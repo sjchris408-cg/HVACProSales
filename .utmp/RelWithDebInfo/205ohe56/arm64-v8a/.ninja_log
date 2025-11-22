@@ -1,0 +1,12 @@
+# ninja log v5
+92	952	7854614371316819	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	355f4ccce16d7a01
+954	1372	7854614375271425	C:/HVACproSales/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/205ohe56/obj/arm64-v8a/libswappywrapper.so	ffd29ee9c49fac99
+49	3176	7854614393619540	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	8f9a68a889bc817f
+36	3185	7854614393604454	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	96cf02a05869d8b6
+26	3211	7854614393976742	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	a198d9d76fbc7f8c
+84	3238	7854614394254427	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	e038f7df52f408aa
+1	3310	7854614394979417	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	834973d0ca19c348
+75	3546	7854614397342459	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	bf1d2ac5fcee649b
+64	3580	7854614397705045	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	d758eb31645b8016
+17	3709	7854614398952534	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	3262e50ee4cd1fcf
+3710	3840	7854614400298777	C:/HVACproSales/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/205ohe56/obj/arm64-v8a/libgame.so	e5b3ab764e7a8f77

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.DefaultCompany.HVACproSales">
+
+    <!-- Camera permission for AR -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    
+    <!-- AR feature requirements -->
+    <uses-feature android:name="android.hardware.camera.ar" android:required="true" />
+    <uses-feature android:name="com.google.ar.core.depth" android:required="false" />
+    
+    <!-- Explicitly exclude Oculus/Quest XR to prevent auto-detection -->
+    <uses-feature android:name="android.hardware.vr.headtracking" android:required="false" android:version="1" />
+    <uses-feature android:name="com.oculus.feature.PASSTHROUGH" android:required="false" />
+
+    <application>
+        <!-- Main launcher activity - MUST have ACTION_MAIN and CATEGORY_LAUNCHER -->
+        <activity android:name="com.unity3d.player.UnityPlayerGameActivity"
+                  android:theme="@style/BaseUnityGameActivityTheme"
+                  android:hardwareAccelerated="true"
+                  android:exported="true"
+                  android:enabled="true"
+                  android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+                  android:launchMode="singleTask"
+                  android:screenOrientation="fullUser"
+                  android:resizeableActivity="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ARCore metadata -->
+        <meta-data android:name="com.google.ar.core" android:value="required" />
+        
+        <!-- Explicitly disable Oculus/Quest XR auto-detection -->
+        <meta-data android:name="com.oculus.intent.category.VR" android:value="none" />
+        
+        <!-- Force permission dialog instead of silently skipping it -->
+        <meta-data android:name="unityplayer.SkipPermissionsDialog"
+                   android:value="false" />
+    </application>
+</manifest>

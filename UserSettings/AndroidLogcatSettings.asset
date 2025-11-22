@@ -1,0 +1,231 @@
+{
+    "m_SelectedDeviceId": "R9KY603DNEK",
+    "m_SelectedProcess": {
+        "deviceId": "",
+        "name": "",
+        "processId": 0,
+        "exited": false
+    },
+    "m_SelectedPriority": 0,
+    "m_KnownProcessesForSerialization": [
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.zui.launcher",
+            "processId": 1986,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 30645,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 20506,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 6772,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 23643,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 2660,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 26600,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 16051,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 11932,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 9965,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 14474,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 19115,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 5764,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 4211,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 25808,
+            "exited": false
+        },
+        {
+            "deviceId": "HA23DS2V",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 22385,
+            "exited": false
+        },
+        {
+            "deviceId": "R9KY603DNEK",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 31784,
+            "exited": true
+        },
+        {
+            "deviceId": "R9KY603DNEK",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 1734,
+            "exited": true
+        },
+        {
+            "deviceId": "R9KY603DNEK",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 3257,
+            "exited": true
+        },
+        {
+            "deviceId": "R9KY603DNEK",
+            "name": "com.DefaultCompany.HVACproSales",
+            "processId": 5866,
+            "exited": true
+        },
+        {
+            "deviceId": "R9KY603DNEK",
+            "name": "com.sec.android.app.launcher",
+            "processId": 2555,
+            "exited": false
+        }
+    ],
+    "m_Tags": {
+        "m_Entries": [
+            {
+                "m_Name": "Filter by all listed tags",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "No Filter",
+                "m_Selected": true
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Tag Control...",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Unity",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "CRASH",
+                "m_Selected": false
+            }
+        ]
+    },
+    "m_ExtraWindowState": {
+        "Type": 0,
+        "Height": 0.0
+    },
+    "m_MemoryViewerState": {
+        "MemoryWindowWidth": 170.0,
+        "MemoryTypeEnabled": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+        ],
+        "MemoryGroup": 2,
+        "AutoCapture": true
+    },
+    "m_FilterOptions": {
+        "m_Filter": "",
+        "m_UseRegularExpressions": true,
+        "m_MatchCase": true
+    },
+    "m_SymbolPaths": [],
+    "m_CaptureVideoSettings": {
+        "TimeLimitEnabled": false,
+        "TimeLimit": 180,
+        "VideoSizeEnabled": false,
+        "VideoSizeX": 1280,
+        "VideoSizeY": 720,
+        "BitRateEnabled": false,
+        "BitRateK": 20000,
+        "DisplayIdEnabled": false,
+        "DisplayId": ""
+    },
+    "m_ScreenCaptureSettings": {
+        "Mode": 0,
+        "m_LastSaveLocation": [
+            "C:\\HVACproSales",
+            "C:\\HVACproSales"
+        ]
+    },
+    "m_QueryLayoutSettings": {
+        "LastLayoutSaveLocation": "",
+        "LastScreenshotSaveLocation": ""
+    },
+    "m_InputSettings": {
+        "ShiftModifier": false,
+        "SendText": "",
+        "PosixKillSignal": 0,
+        "TargetProcess": {
+            "deviceId": "",
+            "name": "",
+            "processId": 0,
+            "exited": false
+        }
+    },
+    "m_AutoScroll": 2
+}
